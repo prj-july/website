@@ -19,6 +19,11 @@ npx wrangler deploy   # publish to project-july.org
 `public/css/tokens.css` is generated from the Project July design system's `tokens.json`;
 regenerate it rather than editing it by hand.
 
+After editing anything in `public/css/`, or rebuilding `public/setup/player.html`, run
+`python3 tools/stamp_css.py`. It puts a hash of each stylesheet in its links, so returning visitors
+don't get a new page with the old styles their browser kept (Cloudflare lets browsers keep CSS for
+4 hours).
+
 ## 3D setup walkthrough
 
 `public/setup/player.html` is the guided walkthrough, embedded on the home page (lazy-loaded, it

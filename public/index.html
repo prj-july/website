@@ -86,12 +86,22 @@
         <p class="eyebrow">For June Oven owners · 2nd gen today</p>
         <h1>Keep your oven working after the cloud goes away.</h1>
         <p class="lead">When June's servers shut down, your oven can no longer be paired, controlled, or show its camera. Project July puts a small replacement server on the oven itself, so it keeps working on your home network. No subscription, and nothing sent over the internet.</p>
+        <div class="usb-get">
+          <div class="usb-get-copy">
+            <h2 class="usb-get-title">Get June USB</h2>
+            <p class="usb-get-text">The free app that makes the USB stick for setting up your oven. Windows 10 and 11, macOS 13 or later. <a href="installer/">Installer guide</a></p>
+          </div>
+          <div class="usb-get-actions">
+            <a class="jo-btn jo-btn-primary" href="https://downloads.project-july.org/june-usb/June-USB.exe">Download for Windows</a>
+            <a class="jo-btn jo-btn-primary" href="https://downloads.project-july.org/june-usb/June-USB.dmg">Download for Mac</a>
+          </div>
+        </div>
         <div class="hero-actions">
-          <a class="jo-btn jo-btn-primary" href="#status">See what works today</a>
+          <a class="jo-btn jo-btn-secondary" href="#status">See what works today</a>
           <a class="jo-btn jo-btn-secondary" href="#how">How it works</a>
         </div>
         <div class="hero-note">
-          <span class="jo-pill"><span class="jo-pill-dot" aria-hidden="true"></span>Community project · beta 0.8</span>
+          <span class="jo-pill"><span class="jo-pill-dot" aria-hidden="true"></span>Community project · installer in beta</span>
           <span class="small muted">Status as of <time datetime="2026-10-24">24 October 2026</time></span>
         </div>
       </div>
@@ -474,7 +484,17 @@
         <div>
           <h3 style="font-size:20px;line-height:28px;font-family:var(--font-sans);margin-bottom:var(--space-4)">Latest updates</h3>
           <!-- Add a new dated line at the top each time something is verified. -->
-          <ol class="updates" reversed start="18">
+          <ol class="updates" reversed start="19">
+            <li>
+              <time datetime="2026-12-30">30 Dec 2026</time>
+              <b>June USB 1.3, out of beta</b>
+              <ul>
+                <li>June USB, the app that makes the installer stick, is no longer in testing. The installer itself is still in beta.</li>
+                <li>On Windows, making a stick no longer opens “You need to format the disk” windows, and erasing the stick starts much sooner.</li>
+                <li>The progress bar now counts erasing and shows a running clock, and the confirm screen fits the window without scrolling.</li>
+                <li><a href="/installer/#download">Download it</a> again for Windows or Mac. Sticks you've already made are fine.</li>
+              </ul>
+            </li>
             <li>
               <time datetime="2026-10-25">25 Oct 2026</time>
               <b>Installer 0.9.1</b>
@@ -652,9 +672,17 @@
     <div class="section-head">
       <p class="eyebrow">Downloads</p>
       <h2>The installer and files</h2>
-      <p class="lead">Installer 0.8 is out for beta testing. June USB makes the USB stick for you, and the installer guide shows every screen.</p>
-      <div class="hero-actions">
-        <a class="jo-btn jo-btn-primary" href="installer/">Open the installer guide<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <p class="lead">June USB makes the USB stick for you. The <a href="installer/">installer guide</a> shows every screen after that.</p>
+    </div>
+
+    <div class="usb-get usb-get-wide">
+      <div class="usb-get-copy">
+        <h3 class="usb-get-title">Get June USB</h3>
+        <p class="usb-get-text">Downloads the installer, checks it and prepares the stick. Windows 10 and 11, macOS 13 or later. On Linux, use <a href="installer/#ventoy">Ventoy</a>.</p>
+      </div>
+      <div class="usb-get-actions">
+        <a class="jo-btn jo-btn-primary" href="https://downloads.project-july.org/june-usb/June-USB.exe">Download for Windows</a>
+        <a class="jo-btn jo-btn-primary" href="https://downloads.project-july.org/june-usb/June-USB.dmg">Download for Mac</a>
       </div>
     </div>
 
@@ -677,8 +705,8 @@
             </tr>
             <tr>
               <td><a class="file-name" href="installer/#stick">June USB</a></td>
-              <td data-label="What it's for" class="muted">The app that makes the USB stick: it downloads the installer image, checks it and prepares the stick. For <a href="https://downloads.project-july.org/june-usb/June-USB.exe">Windows 10 and 11</a> and <a href="https://downloads.project-july.org/june-usb/June-USB.dmg">Mac (macOS 13 or later)</a>. <a href="installer/#stick">How to use it</a>. Source code <a href="https://github.com/prj-july/installer/tree/main/installer/usbtool">on GitHub</a>.</td>
-              <td><span class="jo-pill jo-pill-heat"><span class="jo-pill-dot" aria-hidden="true"></span>Beta</span></td>
+              <td data-label="What it's for" class="muted">Version 1.3. The app that makes the USB stick: it downloads the installer image, checks it and prepares the stick. For <a href="https://downloads.project-july.org/june-usb/June-USB.exe">Windows 10 and 11</a> and <a href="https://downloads.project-july.org/june-usb/June-USB.dmg">Mac (macOS 13 or later)</a>. <a href="installer/#stick">How to use it</a>. Source code <a href="https://github.com/prj-july/installer/tree/main/installer/usbtool">on GitHub</a>.</td>
+              <td><span class="jo-pill jo-pill-ready"><span class="jo-pill-dot" aria-hidden="true"></span>Stable</span></td>
             </tr>
             <tr>
               <td><a class="file-name" href="https://downloads.project-july.org/installer/latest">Installer USB image</a></td>
@@ -753,7 +781,7 @@
         <span class="jo-notice-mark"><svg aria-hidden="true"><use href="#i-shield"/></svg></span>
         <div class="jo-notice-body">
           <p class="jo-notice-title">Where things stand</p>
-          <p class="jo-notice-text">Project July is an early community project. It isn't made or supported by June or Weber. Setup is a one-time job: seven screws, one micro-USB cable and one button. Installer 0.8 is out for beta testing. The code for the app and the oven is public on GitHub. We'll keep the status list above up to date.</p>
+          <p class="jo-notice-text">Project July is an early community project. It isn't made or supported by June or Weber. Setup is a one-time job: seven screws, one micro-USB cable and one button. The installer is in beta testing. The code for the app and the oven is public on GitHub. We'll keep the status list above up to date.</p>
         </div>
       </div>
     </div>
